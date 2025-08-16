@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+
+
+
+  <script>
+    // Asking children from user
+   let noOfChild = Number(prompt("How many children you have? (In number)"));
+   let child =[];
+   let i =1;
+   while(i<=noOfChild)
+   {
+      let name = prompt("Enter the name of " + i + " child");
+      child.push(name);
+      i++;
+   }
+   console.log("Your children : " +  child + ".");
+   
+   // Printing loop in reverse order
+
+   let startNum = Number(prompt("Enter the starting number: "));
+   let endNum = Number(prompt("Enter the ending number: "));
+   let p =startNum;
+   if (startNum < endNum)
+   {
+    alert("The Starting number must be greater than the ending...");
+   }
+   else{
+   while (p >= endNum)
+   {
+     console.log(p);
+     p--;
+    }
+  }
+  </script>
+</body>
+</html>
